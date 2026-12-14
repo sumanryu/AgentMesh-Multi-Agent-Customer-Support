@@ -1,0 +1,17 @@
+[project]
+name = "agentmesh-multi-agent-customer-support"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Suman", email = "sumankuyya@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+agentmesh-multi-agent-customer-support = "agentmesh_multi_agent_customer_support:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
